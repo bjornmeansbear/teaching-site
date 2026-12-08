@@ -48,3 +48,19 @@
 	--text-2xl: var(--text-2xl);
 	--text-2xl--line-height: var(--leading-2xl);
 }
+
+/* Links look like links. Tailwind's preflight strips color and underline,
+   and kit.css sets neither, so linked rows read as plain rows. Underline in
+   the text color, accent on hover: the underline carries "this is a link",
+   not color alone (WCAG 1.4.1). */
+@layer base {
+	a {
+		text-decoration: underline;
+		text-decoration-thickness: 1px;
+		text-underline-offset: 0.2em;
+	}
+	a:hover {
+		color: var(--color-accent);
+		text-decoration-thickness: 2px;
+	}
+}
