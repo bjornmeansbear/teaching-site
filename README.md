@@ -33,8 +33,9 @@ Course Projects. `.env` is git-ignored; never commit the token.
 
 ## Talk pages
 
-A talk can have its own page at `/talks/<slug>`: each slide on the left, the
-words that go with it on the right.
+A talk can have its own page at `/talks/<slug>`: the words as an essay, with
+the slides alongside as illustration. A slide with no words sits with the
+passage before it.
 
 ```sh
 npm run talk -- <slug> "<figma link to the deck's page>"
@@ -51,9 +52,15 @@ slide. Write in that file: running the command again refreshes the images and
 adds new slides at the end, without touching what's there.
 
 In a block, `### ` starts a section heading, `*word*` is italic, `Skip` leaves the slide off the page, `Alt:` describes an image and
-`Credit:` sets small credit text. `draft: true` keeps the page out of the build
-(see it with `npm run dev`), but committed files are still public in this repo.
+`Credit:` sets small credit text. `draft: true` keeps the page and its words out
+of the build (see it with `npm run dev`). Its images are still published with the
+site, and committed files are public in this repo, so check every slide for
+anything private first.
 `row:` is the Notion Teaching row, which links the list to the page.
+
+In the words, `[text](https://…)` makes a link and `*text*` italics. Link a
+thing the first time it comes up: its Bjornpaedia page or its case study on
+a.wjerk.shop.
 
 ## Hosting
 

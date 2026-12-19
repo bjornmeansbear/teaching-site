@@ -7,21 +7,21 @@ slides: https://www.figma.com/design/ltomqlGJOWEk1NEu0T9LSr/AY26---AY27-Lectures
 draft: true
 ---
 
+From the brief for the workshop that went with this talk, *Storytelling & the Commons*:
+
+A two-day experiment in meaning-making. Starting premise: nothing has intrinsic meaning—we, as designers, assign it. We’ll create narratives by re-coding materials, re-interpreting imagery, and working within “the commons”—reusing, disassembling, remixing images and stories. Our process: translating from found image to silent narrative to poster.
+
 ## 272:5506
+
+Skip
 
 Salvaging Signifiers for sustainable systems. Hallo, I'm Kristian Bjornard. Besides teaching I run a studio called Wjerk, where I historically design publications, identities, and websites, but more recently I've been delving into more "other stuff" — more on that later. I've been a photographer, a crappy painter, and illustrator and object-for-exhibition builder, I worked at a record label and illustrated and screen printed a lot of posters and shirts and buttons, and I apprenticed with a book designer before finding one of my callings — making biodiesel and converting old mercedes's into running on vegetable oil... I found this crew of environmental, sustaino, designers and builders, and then we together did more identities, posters, websites and books... Whew. Time for a segue.
 
 ## 264:2077
 
-Sustainable
+Alt: Sustainable Systems Signifiers Salvaging for
 
-Systems
-
-Signifiers
-
-Salvaging
-
-for
+Salvaging Signifiers for sustainable systems. Hallo, I'm Kristian Bjornard. Besides teaching I run a studio called Wjerk, where I historically design publications, identities, and websites, but more recently I've been delving into more "other stuff" — more on that later. I've been a photographer, a crappy painter, and illustrator and object-for-exhibition builder, I worked at a record label and illustrated and screen printed a lot of posters and shirts and buttons, and I apprenticed with a book designer before finding one of my callings — making biodiesel and converting old mercedes's into running on vegetable oil... I found this crew of environmental, sustaino, designers and builders, and then we together did more identities, posters, websites and books... Whew. Time for a segue.
 
 ## 264:2103
 
@@ -39,7 +39,7 @@ https://gml.noaa.gov/ccgg/trends/weekly.html
 
 ## 263:16
 
-a.Wjerk.shop
+[a.Wjerk.shop](https://a.wjerk.shop)
 
 ## 263:21
 
@@ -127,7 +127,7 @@ some quick
 
 ## 280:5683
 
-What is the Commons?
+[What is the Commons?](https://bjornpaedia.wjerk.shop/static/A%2520New%2520Design%2520Commons.html)
 
 Credit: TYPE: Volkorn IMAGE: Agnes Happen, hotelroom 1950s Public Domain // https://www.flickr.com/photos/agnesvh11/48189116631
 
@@ -135,7 +135,7 @@ Credit: TYPE: Volkorn IMAGE: Agnes Happen, hotelroom 1950s Public Domain // http
 
 [The Commons] is all the things we collectively own and have the obligation to pass on to future generations undiminished
 
-— David Bollier, This Land is Our Land
+— [David Bollier](https://bjornpaedia.wjerk.shop/static/David%2520Bollier.html), This Land is Our Land
 
 Credit: TYPE: Space Mono & Work Sans IMAGE: Internet Archive Book Images // Image from page 394 of "The industries of Japan" (1889) Public Domain // https://www.flickr.com/photos/internetarchivebookimages/14598201889/
 
@@ -149,11 +149,11 @@ Credit: TYPE: Compagnon & Work Sans IMAGE: British Library // Magna Carta - capt
 
 A commons is not just a resource … It is a self-organized social system
 
-— Elinor Ostrom
+— [Elinor Ostrom](https://bjornpaedia.wjerk.shop/static/Elinor%2520Ostrom.html)
 
 ## 280:5707
 
-The Public Domain
+[The Public Domain](https://bjornpaedia.wjerk.shop/static/Public%2520Domain.html)
 
 Credit: TYPE: Avara IMAGE: James Sowerby’s British Mineralogy (1802–17) Public Domain Review https://publicdomainreview.org/collection/sowerby-mineralogy/
 
@@ -165,7 +165,7 @@ Credit: TYPE: IBM Plex Mono IMAGE: SDASM Archives, Spacecraft 2 TV-1, c/o statio
 
 ## 280:5667
 
-Vernacular
+[Vernacular](https://bjornpaedia.wjerk.shop/static/Vernacular.html)
 
 Common Design Common People Common Needs
 
@@ -177,7 +177,7 @@ Credit: TYPE: Poppins IMAGE: Swedish National Heritage Board, Riksantikvarieämb
 
 ## 280:5672
 
-Open Source Software
+[Open Source Software](https://bjornpaedia.wjerk.shop/static/Open%2520Source.html)
 
 F/LOSS: Free, Libre, Open Source Software
 
@@ -205,7 +205,7 @@ Defining
 
 Untitled [lights] (1937). Original public domain image from Museum of New Zealand Te Papa Tongarewa CC0
 
-Signs signaling on substrates. What does this mean?
+[Signs signaling on substrates](https://bjornpaedia.wjerk.shop/static/Signs%2520Signaling%2520on%2520Substrates.html). What does this mean?
 
 ## 280:5764
 
@@ -293,7 +293,7 @@ Signaling
 
 Signs
 
-The Sustainabilitist Principles
+[The Sustainabilitist Principles](https://a.wjerk.shop/case-study-sustainabilitist-principles)
 
 ## 265:2483
 
@@ -345,7 +345,7 @@ It looks Innovative & Progressive. Visually model new ideals.
 
 It does not exist.
 
-SUSTAINABLE GRAPHIC DESIGN DOES NOT EXIST
+[SUSTAINABLE GRAPHIC DESIGN DOES NOT EXIST](https://bjornpaedia.wjerk.shop/static/Sustainable%2520Graphic%2520Design%2520Does%2520Not%2520Exist.html)
 
 ## 265:2573
 
@@ -393,11 +393,11 @@ Can design return to its constituent parts?
 
 ## 285:20
 
-PEOPLE PROCESSING PLASTIC
+[PEOPLE PROCESSING PLASTIC](https://a.wjerk.shop/case-study-3p)
 
 PPP
 
-3p.wjerk.shop
+[3p.wjerk.shop](https://3p.wjerk.shop)
 
 We passionately produce new pieces thru boutique plastic processing. Our productive public performances, pedagogical praxis, and semi-practical products provide planetary peers the power to plan protocols for prioritizing a paradisiacal, pristine, unpolluted future.
 
@@ -439,7 +439,7 @@ A Vision Why This Matters?
 
 We need utopian thinking because without it, we are constrained by the tyranny of the possible
 
-— Stephen Duncombe
+— [Stephen Duncombe](https://bjornpaedia.wjerk.shop/static/Stephen%2520Duncombe.html)
 
 Credit: TYPE: Overpass IMAGE: British Library digitised image from page 104 of "Flora's Feast. A masque of flowers, penned & pictured by Walter Crane" No known copyright restrictions // https://www.flickr.com/photos/britishlibrary/11200855145/
 
@@ -449,7 +449,7 @@ Critique the status quo
 
 Develop a parallel design activity that questions and challenges industrial agendas
 
-— Anthony Dunne & Fiona Raby
+— [Anthony Dunne & Fiona Raby](https://bjornpaedia.wjerk.shop/static/Dunne%2520and%2520Raby.html)
 
 Credit: TYPE: Overpass, PicNic, PillowLava IMAGE: Wiggly scan by Kristian Bjørnard; Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) https://creativecommons.org/licenses/by-sa/4.0/
 
@@ -503,7 +503,7 @@ Picture a preferable future. the year is 2035. It is a Scifi scandinavian metrop
 
 ## 286:1785
 
-Solarpunk Boombox
+[Solarpunk Boombox](https://a.wjerk.shop/case-study-solarpunk-boombox)
 
 ## 286:1777
 
@@ -605,7 +605,7 @@ O
 
 ## 263:1351
 
-SPACESHIP EARTH
+[SPACESHIP EARTH](https://bjornpaedia.wjerk.shop/static/Spaceship%2520Earth.html)
 
 Sustain- ability
 
@@ -649,7 +649,7 @@ BIG (Bjarke Ingels Group) COPENHILL AMAGER BAKKE WASTE 2 ENERGY PLANT
 
 ## 263:1372
 
-There is a central quality which is the root criterion of life and spirit in a man, a town, a building, or a wilderness. This quality is objective and precise, but it cannot be named. It is never twice the same, because it always takes its shape from the particular place in which it occurs. — Christopher Alexander, The Timeless Way of Building
+There is a central quality which is the root criterion of life and spirit in a man, a town, a building, or a wilderness. This quality is objective and precise, but it cannot be named. It is never twice the same, because it always takes its shape from the particular place in which it occurs. — [Christopher Alexander](https://bjornpaedia.wjerk.shop/static/Christopher%2520Alexander.html), The Timeless Way of Building
 
 ## 263:1374
 

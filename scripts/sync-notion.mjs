@@ -115,6 +115,7 @@ for (const row of rows) {
 		code: text(p.Code),
 		type: select(p.Type),
 		role: select(p.Role),
+		appointment: select(p.Appointment),
 		level: multi(p.Level),
 		season: select(p.Season),
 		year: num(p.Year),

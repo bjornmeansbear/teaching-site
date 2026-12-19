@@ -1,7 +1,7 @@
 import { error } from '@sveltejs/kit';
 import { existsSync } from 'node:fs';
 import { dev } from '$app/environment';
-import { talks } from '$lib/talks';
+import { talks } from '$lib/server/talks';
 import type { EntryGenerator, PageServerLoad } from './$types';
 
 // Drafts show under `npm run dev` only; the build leaves them out.
