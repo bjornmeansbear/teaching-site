@@ -52,6 +52,7 @@
 	<p class="m-0 text-text-muted">Kristian Bjørnard</p>
 </header>
 
+<main>
 {#if !items.length}
 	<p>Nothing published yet. Mark rows Public in Notion, then run <code>npm run sync</code>.</p>
 {/if}
@@ -71,8 +72,8 @@
 						{/if}
 					</p>
 					<p class="m-0 text-sm text-text-muted">
-						{[item.season, item.year].filter(Boolean).join(' ')}{#if item.at.length}
-							· {item.at.map((a) => a.name).join(', ')}{/if}
+						{[item.season, item.year].filter(Boolean).join(' ')}{#if item.at.length}&nbsp;·
+							{item.at.map((a) => a.name).join(', ')}{/if}
 					</p>
 					{#if item.oneLiner}<p class="m-0 text-sm">{item.oneLiner}</p>{/if}
 					{#if pages.has(item.id)}
@@ -92,6 +93,7 @@
 		</ul>
 	</section>
 {/each}
+</main>
 
 <footer class="mt-12 border-t border-border pt-2 text-sm text-text-muted">
 	<p class="m-0">
