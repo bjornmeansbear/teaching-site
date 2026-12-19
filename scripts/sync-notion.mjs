@@ -122,6 +122,7 @@ for (const row of rows) {
 		sections: num(p.Sections),
 		oneLiner: text(p['One-liner']),
 		link: url(p.Link),
+		slides: url(p.Slides),
 		at: await namedPeople(relIds(p.At)),
 		with: await namedPeople(relIds(p.With)),
 		invitedBy: await namedPeople(relIds(p['Invited by'])),

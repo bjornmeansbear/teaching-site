@@ -11,7 +11,9 @@ export default defineConfig({
 				runes: ({ filename }) => (filename.split(/[/\\]/).includes('node_modules') ? undefined : true)
 			},
 			// Fully prerendered: the build reads src/lib/data/*.json and never talks to Notion.
-			adapter: adapter()
+			adapter: adapter(),
+			// Draft talks have no page in the build, which is not an error.
+			prerender: { handleUnseenRoutes: 'ignore' }
 		})
 	]
 });

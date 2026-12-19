@@ -1,5 +1,7 @@
 <script lang="ts">
+	import { dev } from '$app/environment';
 	import teaching from '$lib/data/teaching.json';
+	import { talks } from '$lib/talks';
 
 	type Item = {
 		id: string;
@@ -10,10 +12,16 @@
 		year: number | null;
 		oneLiner: string | null;
 		link: string | null;
+		slides?: string | null;
 		at: { name: string | null }[];
 	};
 
 	const items = teaching as Item[];
+
+	// Talk pages, matched to their Teaching row. Drafts are linked in dev only.
+	const pages = new Map(
+		talks.filter((t) => t.row && (dev || !t.draft)).map((t) => [t.row, `/talks/${t.slug}`])
+	);
 
 	// One section per Type, in a fixed order; anything untyped goes last.
 	const order = [
@@ -67,6 +75,18 @@
 							· {item.at.map((a) => a.name).join(', ')}{/if}
 					</p>
 					{#if item.oneLiner}<p class="m-0 text-sm">{item.oneLiner}</p>{/if}
+					{#if pages.has(item.id)}
+						<p class="m-0 text-sm">
+							<a href={pages.get(item.id)} aria-label="Slides and text: {item.title}"
+								>Slides and text</a
+							>
+						</p>
+					{/if}
+					{#if item.slides}
+						<p class="m-0 text-sm">
+							<a href={item.slides} aria-label="Slides: {item.title}">Slides</a>
+						</p>
+					{/if}
 				</li>
 			{/each}
 		</ul>

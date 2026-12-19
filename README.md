@@ -31,6 +31,30 @@ git add src/lib/data && git commit -m "sync teaching data"
 The Notion integration needs access to Teaching, People & Organizations and
 Course Projects. `.env` is git-ignored; never commit the token.
 
+## Talk pages
+
+A talk can have its own page at `/talks/<slug>`: each slide on the left, the
+words that go with it on the right.
+
+```sh
+npm run talk -- <slug> "<figma link to the deck's page>"
+```
+
+A Figma link needs `FIGMA_TOKEN` in `.env`. Anything else (Canva, Penpot,
+Google Slides, Keynote): export a PDF and give the command that file instead
+(needs `brew install poppler`), then put the deck's link in `slides:`. PDF
+slides are matched by page number, so a slide inserted mid-deck shifts the words.
+
+The command exports the slide images to
+`static/talks/<slug>/` and writes `src/talks/<slug>.md`, with one block per
+slide. Write in that file: running the command again refreshes the images and
+adds new slides at the end, without touching what's there.
+
+In a block, `### ` starts a section heading, `*word*` is italic, `Skip` leaves the slide off the page, `Alt:` describes an image and
+`Credit:` sets small credit text. `draft: true` keeps the page out of the build
+(see it with `npm run dev`), but committed files are still public in this repo.
+`row:` is the Notion Teaching row, which links the list to the page.
+
 ## Hosting
 
 **GitHub Pages, not Cloudflare Pages** like my other sites. I chose it to learn
