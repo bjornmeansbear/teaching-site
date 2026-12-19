@@ -1,8 +1,8 @@
 ---
-title: HAM: KB Work and Workshop
-at: 
+title: Make It Mean Something
+at: HAW Hamburg
 date: 
-row: 
+row: 41855aa2-8d71-8161-a9d3-c5da7236601c
 slides: https://www.figma.com/design/ltomqlGJOWEk1NEu0T9LSr/AY26---AY27-Lectures-and-Presentations?node-id=208-96
 draft: true
 ---
