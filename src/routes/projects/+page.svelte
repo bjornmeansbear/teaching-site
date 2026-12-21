@@ -58,6 +58,7 @@
 			<li id={project.slug} class="scroll-mt-4 border-b border-border py-2 target:border-l-4 target:pl-3">
 				<h2 class="m-0 text-base">{project.title}</h2>
 				{#if project.aka}<p class="m-0 text-sm text-text-muted">{project.aka}</p>{/if}
+				{#if project.with}<p class="m-0 text-sm">Written with {project.with}</p>{/if}
 				{#if project.classes.length}
 					<p class="m-0 text-sm text-text-muted">{taughtIn(project.classes)}</p>
 				{/if}

@@ -8,6 +8,7 @@
 //   - A person or organization (At / With / Invited by) is named only if its
 //     People & Organizations row has "OK to name" checked; otherwise dropped.
 //   - A course project is included only if it is mine ("Written by" is blank),
+//     or I co-wrote it and "Co-writer said yes" is checked,
 //     is not an "Idea", and is not tagged "Check before reuse".
 //   - A project names a class only if that class is itself Public.
 //   - Briefs behind a login (Canvas, a private repo) are left out, not linked.
@@ -105,6 +106,15 @@ const slugify = (s) =>
 		.replace(/[^a-z0-9]+/g, '-')
 		.replace(/^-|-$/g, '');
 
+// Co-written: my name is in "Written by", and everyone else in it agreed.
+const sharedByAll = (p) =>
+	/Bj[øo]rnard/.test(text(p['Written by']) ?? '') && p['Co-writer said yes']?.checkbox === true;
+const coWriters = (p) =>
+	(text(p['Written by']) ?? '')
+		.split(/\s*(?:&|,|\band\b)\s*/)
+		.filter((name) => name && !/Bj[øo]rnard/.test(name))
+		.join(' and ') || null;
+
 const openLink = (link) =>
 	link && !NOT_PUBLIC.some((start) => link.toLowerCase().startsWith(start)) ? link : null;
 
@@ -152,7 +162,7 @@ const projects = (await queryAll(PROJECTS_DS))
 	.filter(
 		({ properties: p }) =>
 			titleOf({ properties: p }) &&
-			!text(p['Written by']) &&
+			(!text(p['Written by']) || sharedByAll(p)) &&
 			!p.Idea?.checkbox &&
 			!multi(p.Tags).includes('Check before reuse')
 	)
@@ -164,6 +174,7 @@ const projects = (await queryAll(PROJECTS_DS))
 			slug: slugify(title),
 			title,
 			aka: text(p.AKA),
+			with: coWriters(p),
 			brief: openLink(url(p.Source)),
 			arena: url(p['Are.na']),
 			classes: relIds(p['Taught in'])

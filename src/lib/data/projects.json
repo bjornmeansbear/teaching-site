@@ -4,6 +4,7 @@
 		"slug": "2-frames",
 		"title": "2 Frames",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -15,6 +16,7 @@
 		"slug": "55-frame-remix",
 		"title": "55 Frame Remix",
 		"aka": null,
+		"with": "Jason Gottlieb",
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -27,6 +29,7 @@
 		"slug": "a-black-square-challenge-exploring-visual-elements-and-design-principles",
 		"title": "A Black Square Challenge: Exploring Visual Elements and Design Principles",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-color/exercise-black-square-challenge.md",
 		"arena": null,
 		"classes": [
@@ -38,6 +41,7 @@
 		"slug": "a-digital-layout",
 		"title": "A Digital Layout",
 		"aka": "The Work of Art in the Age of Mechanical Reproduction",
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -49,6 +53,7 @@
 		"slug": "a-perfectly-wrapped-box",
 		"title": "A Perfectly Wrapped Box",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-sustainable-packaging/exercise-perfectly-wrapped-box.md",
 		"arena": null,
 		"classes": [
@@ -60,6 +65,7 @@
 		"slug": "a-storehouse-of-treasures",
 		"title": "A Storehouse of Treasures",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": "https://www.are.na/bjornmeansbear/project-storehouse-of-treasures",
 		"classes": [
@@ -71,6 +77,7 @@
 		"slug": "albers-color-studies",
 		"title": "Albers Color Studies",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-color/exercise-albers-color-studies.md",
 		"arena": null,
 		"classes": [
@@ -82,6 +89,7 @@
 		"slug": "animate-the-static",
 		"title": "Animate the Static",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -93,6 +101,7 @@
 		"slug": "animated-frames",
 		"title": "Animated Frames",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/courses/gd3/projects.html",
 		"arena": null,
 		"classes": [
@@ -105,6 +114,7 @@
 		"slug": "animated-identity",
 		"title": "Animated Identity",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/courses/gd3/projects.html",
 		"arena": null,
 		"classes": [
@@ -119,6 +129,7 @@
 		"slug": "animated-infographic",
 		"title": "Animated Infographic",
 		"aka": "Info-mograph-ic",
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -130,6 +141,7 @@
 		"slug": "animated-lyrics",
 		"title": "Animated Lyrics",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -141,6 +153,7 @@
 		"slug": "animated-shapes",
 		"title": "Animated Shapes",
 		"aka": "Shape & Sound (2016)",
+		"with": null,
 		"brief": "https://teaching.ookb.co/courses/gd3/projects.html",
 		"arena": null,
 		"classes": [
@@ -155,6 +168,7 @@
 		"slug": "animated-word",
 		"title": "Animated Word",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/courses/gd3/projects.html",
 		"arena": null,
 		"classes": [
@@ -167,6 +181,7 @@
 		"slug": "arrival-in-miniature",
 		"title": "Arrival, in miniature",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -178,6 +193,7 @@
 		"slug": "background-hijinks",
 		"title": "Background Hijinks",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/courses/gd2/",
 		"arena": null,
 		"classes": [
@@ -189,6 +205,7 @@
 		"slug": "best-worst-packaging",
 		"title": "Best/Worst (packaging)",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-sustainable-packaging/project-best-worst.md",
 		"arena": null,
 		"classes": [
@@ -200,6 +217,7 @@
 		"slug": "chinese-takeout-container",
 		"title": "Chinese Takeout Container",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-sustainable-packaging/exercise-takeout-container.md",
 		"arena": null,
 		"classes": [
@@ -211,6 +229,7 @@
 		"slug": "color-aid-matching",
 		"title": "Color Aid Matching!",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-color/exercise-color-aid-matching.md",
 		"arena": null,
 		"classes": [
@@ -222,6 +241,7 @@
 		"slug": "color-installation",
 		"title": "Color Installation",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-color/project-color-installation.md",
 		"arena": null,
 		"classes": [
@@ -233,6 +253,7 @@
 		"slug": "color-stories-with-just-squares",
 		"title": "Color Stories with Just Squares",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-color/exercise-color-stories-with-squares.md",
 		"arena": null,
 		"classes": [
@@ -244,6 +265,7 @@
 		"slug": "color-walk-color-zine",
 		"title": "Color Walk + Color Zine",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-color/project-color-walk.md",
 		"arena": null,
 		"classes": [
@@ -255,6 +277,7 @@
 		"slug": "concrete-fluid-amorphous",
 		"title": "Concrete, Fluid, Amorphous",
 		"aka": "Also called “Solid, Liquid, Gas”",
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -267,6 +290,7 @@
 		"slug": "copyright-commons-creativity-workshop",
 		"title": "Copyright, Commons, Creativity Workshop",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": "https://www.are.na/bjornmeansbear/workshop-copyright-a-new-design-commons",
 		"classes": [
@@ -279,6 +303,7 @@
 		"slug": "define-design",
 		"title": "Define Design",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -291,6 +316,7 @@
 		"slug": "design-a-mations",
 		"title": "Design-a-Mations",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/courses/gd3/designamation.html",
 		"arena": null,
 		"classes": [
@@ -304,6 +330,7 @@
 		"slug": "design-family-tree",
 		"title": "Design Family Tree",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": []
@@ -313,6 +340,7 @@
 		"slug": "designing-preferable-futures",
 		"title": "Designing Preferable Futures",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -325,6 +353,7 @@
 		"slug": "documentation",
 		"title": "Documentation",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -336,6 +365,7 @@
 		"slug": "drawdown-diptych",
 		"title": "Drawdown Diptych",
 		"aka": "Poster Diptych",
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/workshop-semiotic-commons/drawdown-diptych-full-syllabus.md",
 		"arena": null,
 		"classes": [
@@ -349,6 +379,7 @@
 		"slug": "exhibition-roles",
 		"title": "Exhibition Roles",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -360,6 +391,7 @@
 		"slug": "exhibition-text",
 		"title": "Exhibition Text",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -371,6 +403,7 @@
 		"slug": "explanatory-explanatory",
 		"title": "Explanatory Explanatory",
 		"aka": "How To _ …",
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -383,6 +416,7 @@
 		"slug": "field-experiment",
 		"title": "Field Experiment",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": []
@@ -392,6 +426,7 @@
 		"slug": "fifty-observations",
 		"title": "Fifty Observations",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -403,6 +438,7 @@
 		"slug": "final-archive-and-writeup",
 		"title": "Final Archive and Writeup",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -414,6 +450,7 @@
 		"slug": "flipbook",
 		"title": "Flipbook",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": "https://www.are.na/bjornmeansbear/project-flipbook",
 		"classes": [
@@ -425,6 +462,7 @@
 		"slug": "four-design-reproductions",
 		"title": "Four Design Reproductions",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -437,6 +475,7 @@
 		"slug": "gd2-final-portfolio-website",
 		"title": "GD2 Final: portfolio website",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/2017/gd2/final/",
 		"arena": null,
 		"classes": [
@@ -448,6 +487,7 @@
 		"slug": "gd3-final-weeks-project-motion-research",
 		"title": "GD3 Final Weeks Project (motion research)",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -459,6 +499,7 @@
 		"slug": "graphic-elements-on-found-footage",
 		"title": "Graphic Elements on Found Footage",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -470,6 +511,7 @@
 		"slug": "hacking-the-behance-api",
 		"title": "Hacking the Behance API",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -481,6 +523,7 @@
 		"slug": "hard-questions",
 		"title": "Hard Questions",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -492,6 +535,7 @@
 		"slug": "html-css-poster",
 		"title": "HTML/CSS Poster",
 		"aka": "Web Poster",
+		"with": null,
 		"brief": "https://teaching.ookb.co/courses/im1/webposter.html",
 		"arena": null,
 		"classes": [
@@ -505,6 +549,7 @@
 		"slug": "invisible-cities",
 		"title": "Invisible Cities",
 		"aka": "Invisible Cities: An Exploration in Semiotics, Meaning, Analogy, and Metaphor",
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -516,6 +561,7 @@
 		"slug": "kinetic-type",
 		"title": "Kinetic Type",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": "https://www.are.na/bjornmeansbear/project-kinetic-type",
 		"classes": [
@@ -527,6 +573,7 @@
 		"slug": "knowledge-domain",
 		"title": "Knowledge Domain",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": "https://www.are.na/bjornmeansbear/knowledge-domain",
 		"classes": []
@@ -536,6 +583,7 @@
 		"slug": "laptop-sleeve-ideate-prototype-refine-maintain-reproduce",
 		"title": "Laptop Sleeve: Ideate, Prototype, Refine, Maintain, Reproduce",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -548,6 +596,7 @@
 		"slug": "loopity-loop",
 		"title": "Loopity Loop",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": "https://www.are.na/bjornmeansbear/project-loopity-loop",
 		"classes": [
@@ -561,6 +610,7 @@
 		"slug": "love-hate",
 		"title": "Love/Hate",
 		"aka": "4 Examples",
+		"with": null,
 		"brief": "https://teaching.ookb.co/courses/gd3/projects.html",
 		"arena": null,
 		"classes": [
@@ -574,6 +624,7 @@
 		"slug": "lyrical-grid",
 		"title": "Lyrical Grid",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/2017/gd2/lyrical-grid/",
 		"arena": null,
 		"classes": [
@@ -585,6 +636,7 @@
 		"slug": "mapping-the-domain",
 		"title": "Mapping the Domain",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": []
@@ -594,6 +646,7 @@
 		"slug": "mq-animations",
 		"title": "MQ Animations",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/2017/gd2/mq-animations/",
 		"arena": null,
 		"classes": [
@@ -605,6 +658,7 @@
 		"slug": "o1-counterfeit",
 		"title": "O1: Counterfeit",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -616,6 +670,7 @@
 		"slug": "o2-bootleg",
 		"title": "O2: Bootleg",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -627,6 +682,7 @@
 		"slug": "o3-appropriation",
 		"title": "O3: Appropriation",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -638,6 +694,7 @@
 		"slug": "o3-remix",
 		"title": "O3: Remix",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": "https://www.are.na/bjornmeansbear/project-remix-reference",
 		"classes": [
@@ -649,6 +706,7 @@
 		"slug": "observations-over-time",
 		"title": "Observations Over Time",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": "https://www.are.na/bjornmeansbear/project-observe",
 		"classes": [
@@ -660,6 +718,7 @@
 		"slug": "originality-counterfeit-bootleg-remix",
 		"title": "Originality: Counterfeit / Bootleg / Remix",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -671,6 +730,7 @@
 		"slug": "p1-communicative-formalisms",
 		"title": "P1: Communicative Formalisms",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -682,6 +742,7 @@
 		"slug": "p2-modular-model-making",
 		"title": "P2: Modular Model Making",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -693,6 +754,7 @@
 		"slug": "p3-one-typeface-one-size-no-problem",
 		"title": "P3: One Typeface One Size; No Problem",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -704,6 +766,7 @@
 		"slug": "p4-semiotic-signage-system",
 		"title": "P4: Semiotic Signage System",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -715,6 +778,7 @@
 		"slug": "p5-course-systems-manual",
 		"title": "P5: Course Systems Manual",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -726,6 +790,7 @@
 		"slug": "package-cooker",
 		"title": "Package Cooker",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-sustainable-packaging/exercise-package-cooker.md",
 		"arena": null,
 		"classes": [
@@ -737,6 +802,7 @@
 		"slug": "packaging-the-immaterial",
 		"title": "Packaging the Immaterial",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-sustainable-packaging/project-packaging-the-immaterial.md",
 		"arena": null,
 		"classes": [
@@ -748,6 +814,7 @@
 		"slug": "paper-cuts-expansion-of-the-square",
 		"title": "Paper Cuts / Expansion of the Square",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-color/exercise-expansion-of-the-square.md",
 		"arena": null,
 		"classes": [
@@ -759,6 +826,7 @@
 		"slug": "paragraphs-on-conceptual-art-web-typesetting",
 		"title": "Paragraphs on Conceptual Art: web typesetting",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/2017/gd2/sol-lewitt/",
 		"arena": null,
 		"classes": [
@@ -770,6 +838,7 @@
 		"slug": "percentage-grid-flexible-form-image-and-text",
 		"title": "Percentage Grid: Flexible Form, Image, and Text",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -781,6 +850,7 @@
 		"slug": "personal-about-page",
 		"title": "Personal About Page",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/courses/im1/aboutpages.html",
 		"arena": null,
 		"classes": [
@@ -792,6 +862,7 @@
 		"slug": "personal-chronology",
 		"title": "Personal Chronology",
 		"aka": null,
+		"with": null,
 		"brief": "https://mg.ookb.co/projects.html",
 		"arena": null,
 		"classes": [
@@ -803,6 +874,7 @@
 		"slug": "personal-reel",
 		"title": "Personal Reel",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -814,6 +886,7 @@
 		"slug": "photographic-color-wheel",
 		"title": "Photographic Color Wheel",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-color/project-photographic-color-wheel.md",
 		"arena": "https://www.are.na/bjornmeansbear/ff120-color-wheels",
 		"classes": [
@@ -825,6 +898,7 @@
 		"slug": "point-of-view-inquiry-statement",
 		"title": "Point of View / Inquiry Statement",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -836,6 +910,7 @@
 		"slug": "process-book",
 		"title": "Process Book",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": "https://www.are.na/bjornmeansbear/project-process-book",
 		"classes": []
@@ -845,6 +920,7 @@
 		"slug": "putting-it-all-together-multi-page-site",
 		"title": "Putting It All Together (multi-page site)",
 		"aka": "IM1 Final",
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -857,6 +933,7 @@
 		"slug": "reduce-reuse-recycle",
 		"title": "Reduce, Reuse, Recycle",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/gd314-sgd/publication/blob/master/kristian/reduce-reuse-recycle.md",
 		"arena": "https://www.are.na/bjornmeansbear/project-post-3-rs",
 		"classes": [
@@ -868,6 +945,7 @@
 		"slug": "representing-time-on-a-static-plane",
 		"title": "Representing Time on a Static Plane",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": []
@@ -877,6 +955,7 @@
 		"slug": "research-reinterpretation-reflection",
 		"title": "Research, Reinterpretation, Reflection",
 		"aka": "RRR",
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -889,6 +968,7 @@
 		"slug": "reverse-storyboard",
 		"title": "Reverse Storyboard",
 		"aka": null,
+		"with": null,
 		"brief": "https://gd3.ookb.co/projects.html",
 		"arena": null,
 		"classes": [
@@ -900,6 +980,7 @@
 		"slug": "semantic-elements",
 		"title": "Semantic Elements",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/courses/im1/projects.html",
 		"arena": null,
 		"classes": [
@@ -911,6 +992,7 @@
 		"slug": "semiotic-still-life",
 		"title": "Semiotic Still Life",
 		"aka": "Semantic Still Life (2016)",
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-some-semiotics/project-semiotic-still-life.md",
 		"arena": "https://www.are.na/bjornmeansbear/project-still-life",
 		"classes": [
@@ -924,6 +1006,7 @@
 		"slug": "set-to-music",
 		"title": "Set To Music",
 		"aka": "Music and Motion",
+		"with": null,
 		"brief": null,
 		"arena": "https://www.are.na/bjornmeansbear/project-set-to-music",
 		"classes": [
@@ -936,6 +1019,7 @@
 		"slug": "site-map",
 		"title": "Site Map",
 		"aka": null,
+		"with": null,
 		"brief": "https://mg.ookb.co/projects.html",
 		"arena": null,
 		"classes": [
@@ -947,6 +1031,7 @@
 		"slug": "speculative-design-motion",
 		"title": "Speculative Design (motion)",
 		"aka": null,
+		"with": null,
 		"brief": "https://mograph.ookb.co/2-SpeculativeDesign.pdf",
 		"arena": null,
 		"classes": [
@@ -958,6 +1043,7 @@
 		"slug": "still-life-and-flags",
 		"title": "Still Life and Flags",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-some-semiotics/project-semiotic-still-life.md#ff120-color-design-version-fall-2024",
 		"arena": "https://www.are.na/bjornmeansbear/project-flag",
 		"classes": [
@@ -969,6 +1055,7 @@
 		"slug": "stop-motion-animation",
 		"title": "Stop Motion Animation",
 		"aka": null,
+		"with": null,
 		"brief": "https://gd3.ookb.co/projects.html",
 		"arena": null,
 		"classes": [
@@ -981,6 +1068,7 @@
 		"slug": "subjective-dictionary",
 		"title": "Subjective Dictionary",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-some-semiotics/project-subjective-dictionary.md",
 		"arena": "https://www.are.na/bjornmeansbear/project-dictionary",
 		"classes": []
@@ -990,6 +1078,7 @@
 		"slug": "sustainabilitize-your-designs",
 		"title": "Sustainabilitize Your Designs",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -1002,6 +1091,7 @@
 		"slug": "sustainability-project-epilogue",
 		"title": "Sustainability Project Epilogue",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -1013,6 +1103,7 @@
 		"slug": "sustainable-graphic-design-a-publication",
 		"title": "Sustainable Graphic Design: A Publication",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/gd314-sgd/publication",
 		"arena": null,
 		"classes": [
@@ -1024,6 +1115,7 @@
 		"slug": "the-animated-text",
 		"title": "The Animated Text",
 		"aka": null,
+		"with": null,
 		"brief": "https://mograph.ookb.co/1-AnimatedText.pdf",
 		"arena": null,
 		"classes": [
@@ -1035,6 +1127,7 @@
 		"slug": "the-best-package-ever",
 		"title": "The Best Package Ever",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-sustainable-packaging/project-best-package-ever.md",
 		"arena": null,
 		"classes": [
@@ -1046,6 +1139,7 @@
 		"slug": "the-case-study",
 		"title": "The Case Study",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -1057,6 +1151,7 @@
 		"slug": "the-critical-journal",
 		"title": "The Critical Journal",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": "https://www.are.na/bjornmeansbear/project-critical-journal",
 		"classes": [
@@ -1068,6 +1163,7 @@
 		"slug": "the-degree-project",
 		"title": "The Degree Project",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": "https://www.are.na/bjornmeansbear/good-examples-of-degree-projects",
 		"classes": [
@@ -1079,6 +1175,7 @@
 		"slug": "the-explainer-video",
 		"title": "The Explainer Video",
 		"aka": "The Presentation",
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -1090,6 +1187,7 @@
 		"slug": "the-long-scroll",
 		"title": "The Long Scroll",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/courses/im1/longscroll.html",
 		"arena": null,
 		"classes": [
@@ -1101,6 +1199,7 @@
 		"slug": "thesis-trailer",
 		"title": "Thesis Trailer",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": []
@@ -1110,6 +1209,7 @@
 		"slug": "time-motion-graphic-design-the-essay",
 		"title": "Time + Motion + Graphic Design: the essay",
 		"aka": null,
+		"with": null,
 		"brief": "https://teaching.ookb.co/courses/gd3/projects.html",
 		"arena": null,
 		"classes": [
@@ -1122,6 +1222,7 @@
 		"slug": "touch-interface",
 		"title": "Touch Interface",
 		"aka": null,
+		"with": null,
 		"brief": "https://mg.ookb.co/projects.html",
 		"arena": null,
 		"classes": [
@@ -1133,6 +1234,7 @@
 		"slug": "typologies",
 		"title": "Typologies",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-some-semiotics/project-typologies.md",
 		"arena": null,
 		"classes": []
@@ -1142,6 +1244,7 @@
 		"slug": "value-grayscale-scavenger-hunt",
 		"title": "Value: Grayscale Scavenger Hunt",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-color/exercise-grayscale-scavenger-hunt.md",
 		"arena": null,
 		"classes": [
@@ -1153,6 +1256,7 @@
 		"slug": "waste-collection",
 		"title": "“Waste” Collection",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -1164,6 +1268,7 @@
 		"slug": "what-do-you-want-to-sustain-engage-an-audience",
 		"title": "What Do You Want to Sustain? (engage an audience)",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -1175,6 +1280,7 @@
 		"slug": "what-does-sustainable-graphic-design-look-like-design-a-day",
 		"title": "What Does Sustainable Graphic Design Look Like? (Design-a-Day)",
 		"aka": "Design-a-day: finding a sustainable vernacular",
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -1187,6 +1293,7 @@
 		"slug": "wiki-re-design",
 		"title": "Wiki Re-Design",
 		"aka": null,
+		"with": null,
 		"brief": "https://mg.ookb.co/projects.html",
 		"arena": null,
 		"classes": [
@@ -1198,6 +1305,7 @@
 		"slug": "worst-re-design",
 		"title": "Worst Re-Design",
 		"aka": null,
+		"with": null,
 		"brief": "https://github.com/bjornmeansbear/lectureScripts/blob/master/lecture-sustainable-packaging/project-worst-redesign.md",
 		"arena": null,
 		"classes": [
@@ -1209,6 +1317,7 @@
 		"slug": "zine-tastic",
 		"title": "Zine-tastic",
 		"aka": null,
+		"with": null,
 		"brief": null,
 		"arena": null,
 		"classes": [

@@ -15,7 +15,8 @@ What gets published is decided in Notion, and enforced by the sync script:
 
 - only Teaching rows with **Visibility = Public**
 - people and organizations only if **OK to name** is checked
-- course projects only if they're mine (**Written by** is blank), aren't marked
+- course projects only if they're mine (**Written by** is blank), or co-written
+  with **Co-writer said yes** checked (the site names them), and aren't marked
   **Idea**, and aren't tagged **Check before reuse**
 - a brief is linked only if a visitor can open it (no Canvas, no private repo)
 - Notes fields are never synced
