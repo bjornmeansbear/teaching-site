@@ -46,6 +46,9 @@ them in the file. Leave out student names, rooms, and links that need a login.
 A "How it's graded" section stays off the page too, and so does a line like
 "Fourteen points." The site shares the project, not the grading.
 
+If a project is based on someone else's, end the brief with a "Where this comes
+from" section: who, what, where, when, and a link.
+
 ## Talk pages
 
 A talk can have its own page at `/talks/<slug>`: the words as an essay, with

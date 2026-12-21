@@ -30,6 +30,13 @@
 		credit and share your version the same way.
 	</p>
 	<p class="mt-3 mb-0 max-w-tablet">
+		Every project here is a remix of the assignments, books and work that came before it. When I know
+		where one started, I’ll name the source and link to it. I’m still adding these. If you recognize
+		something and I haven’t given credit, <a href="mailto:{EMAIL}?subject=A%20missing%20credit"
+			>tell me</a
+		>.
+	</p>
+	<p class="mt-3 mb-0 max-w-tablet">
 		If you teach one, tell me what you changed and what your students made. Use “Suggest a change” on
 		any project (it needs a GitHub account), or <a href="mailto:{EMAIL}?subject=Your%20projects"
 			>email me</a
