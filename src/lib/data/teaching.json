@@ -24,7 +24,28 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "P1: Communicative Formalisms",
+				"slug": "p1-communicative-formalisms"
+			},
+			{
+				"title": "P2: Modular Model Making",
+				"slug": "p2-modular-model-making"
+			},
+			{
+				"title": "P3: One Typeface One Size; No Problem",
+				"slug": "p3-one-typeface-one-size-no-problem"
+			},
+			{
+				"title": "P4: Semiotic Signage System",
+				"slug": "p4-semiotic-signage-system"
+			},
+			{
+				"title": "P5: Course Systems Manual",
+				"slug": "p5-course-systems-manual"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-8141-87ca-d3bc650b0d75",
@@ -51,7 +72,44 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "A Storehouse of Treasures",
+				"slug": "a-storehouse-of-treasures"
+			},
+			{
+				"title": "Documentation",
+				"slug": "documentation"
+			},
+			{
+				"title": "Exhibition Roles",
+				"slug": "exhibition-roles"
+			},
+			{
+				"title": "Exhibition Text",
+				"slug": "exhibition-text"
+			},
+			{
+				"title": "Point of View / Inquiry Statement",
+				"slug": "point-of-view-inquiry-statement"
+			},
+			{
+				"title": "The Case Study",
+				"slug": "the-case-study"
+			},
+			{
+				"title": "The Critical Journal",
+				"slug": "the-critical-journal"
+			},
+			{
+				"title": "The Degree Project",
+				"slug": "the-degree-project"
+			},
+			{
+				"title": "The Explainer Video",
+				"slug": "the-explainer-video"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81cf-a84b-f5629589b8c9",
@@ -139,7 +197,20 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Arrival, in miniature",
+				"slug": "arrival-in-miniature"
+			},
+			{
+				"title": "Fifty Observations",
+				"slug": "fifty-observations"
+			},
+			{
+				"title": "Final Archive and Writeup",
+				"slug": "final-archive-and-writeup"
+			}
+		]
 	},
 	{
 		"id": "43b55aa2-8d71-8148-bbef-c863946a9d74",
@@ -256,7 +327,32 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Copyright, Commons, Creativity Workshop",
+				"slug": "copyright-commons-creativity-workshop"
+			},
+			{
+				"title": "Define Design",
+				"slug": "define-design"
+			},
+			{
+				"title": "Designing Preferable Futures",
+				"slug": "designing-preferable-futures"
+			},
+			{
+				"title": "Drawdown Diptych",
+				"slug": "drawdown-diptych"
+			},
+			{
+				"title": "Four Design Reproductions",
+				"slug": "four-design-reproductions"
+			},
+			{
+				"title": "Laptop Sleeve: Ideate, Prototype, Refine, Maintain, Reproduce",
+				"slug": "laptop-sleeve-ideate-prototype-refine-maintain-reproduce"
+			}
+		]
 	},
 	{
 		"id": "43b55aa2-8d71-816e-9f56-d4c34fe09486",
@@ -310,7 +406,32 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Copyright, Commons, Creativity Workshop",
+				"slug": "copyright-commons-creativity-workshop"
+			},
+			{
+				"title": "Define Design",
+				"slug": "define-design"
+			},
+			{
+				"title": "Designing Preferable Futures",
+				"slug": "designing-preferable-futures"
+			},
+			{
+				"title": "Drawdown Diptych",
+				"slug": "drawdown-diptych"
+			},
+			{
+				"title": "Four Design Reproductions",
+				"slug": "four-design-reproductions"
+			},
+			{
+				"title": "Laptop Sleeve: Ideate, Prototype, Refine, Maintain, Reproduce",
+				"slug": "laptop-sleeve-ideate-prototype-refine-maintain-reproduce"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81a6-b146-f3d422b42431",
@@ -414,7 +535,48 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "A Black Square Challenge: Exploring Visual Elements and Design Principles",
+				"slug": "a-black-square-challenge-exploring-visual-elements-and-design-principles"
+			},
+			{
+				"title": "Albers Color Studies",
+				"slug": "albers-color-studies"
+			},
+			{
+				"title": "Color Aid Matching!",
+				"slug": "color-aid-matching"
+			},
+			{
+				"title": "Color Installation",
+				"slug": "color-installation"
+			},
+			{
+				"title": "Color Stories with Just Squares",
+				"slug": "color-stories-with-just-squares"
+			},
+			{
+				"title": "Color Walk + Color Zine",
+				"slug": "color-walk-color-zine"
+			},
+			{
+				"title": "Paper Cuts / Expansion of the Square",
+				"slug": "paper-cuts-expansion-of-the-square"
+			},
+			{
+				"title": "Photographic Color Wheel",
+				"slug": "photographic-color-wheel"
+			},
+			{
+				"title": "Still Life and Flags",
+				"slug": "still-life-and-flags"
+			},
+			{
+				"title": "Value: Grayscale Scavenger Hunt",
+				"slug": "value-grayscale-scavenger-hunt"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81a7-9437-debb7d7be7b4",
@@ -441,7 +603,12 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "“Waste” Collection",
+				"slug": "waste-collection"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81f5-953c-eeab8a8f12dd",
@@ -468,7 +635,20 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Career Plans A and B",
+				"slug": "career-plans-a-and-b"
+			},
+			{
+				"title": "Personal Brand and Portfolio",
+				"slug": "personal-brand-and-portfolio"
+			},
+			{
+				"title": "Speaker Reflection",
+				"slug": "speaker-reflection"
+			}
+		]
 	},
 	{
 		"id": "43b55aa2-8d71-8125-bd5e-f44b0aabd228",
@@ -522,7 +702,36 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Concrete, Fluid, Amorphous",
+				"slug": "concrete-fluid-amorphous"
+			},
+			{
+				"title": "O1: Counterfeit",
+				"slug": "o1-counterfeit"
+			},
+			{
+				"title": "O2: Bootleg",
+				"slug": "o2-bootleg"
+			},
+			{
+				"title": "O3: Appropriation",
+				"slug": "o3-appropriation"
+			},
+			{
+				"title": "O3: Remix",
+				"slug": "o3-remix"
+			},
+			{
+				"title": "Originality: Counterfeit / Bootleg / Remix",
+				"slug": "originality-counterfeit-bootleg-remix"
+			},
+			{
+				"title": "Semiotic Still Life",
+				"slug": "semiotic-still-life"
+			}
+		]
 	},
 	{
 		"id": "43b55aa2-8d71-8110-bbf9-f4c1c0f369e1",
@@ -901,7 +1110,12 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Drawdown Diptych",
+				"slug": "drawdown-diptych"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-811b-9da7-faab29a6d06e",
@@ -1008,7 +1222,28 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Hard Questions",
+				"slug": "hard-questions"
+			},
+			{
+				"title": "Kinetic Type",
+				"slug": "kinetic-type"
+			},
+			{
+				"title": "Loopity Loop",
+				"slug": "loopity-loop"
+			},
+			{
+				"title": "Observations Over Time",
+				"slug": "observations-over-time"
+			},
+			{
+				"title": "Set To Music",
+				"slug": "set-to-music"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81a8-92a1-d1438534b486",
@@ -1117,7 +1352,12 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Semiotic Still Life",
+				"slug": "semiotic-still-life"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-8140-a08d-e2d9aa6c0aca",
@@ -1225,7 +1465,16 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Reduce, Reuse, Recycle",
+				"slug": "reduce-reuse-recycle"
+			},
+			{
+				"title": "Sustainable Graphic Design: A Publication",
+				"slug": "sustainable-graphic-design-a-publication"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-8143-b8d7-dcccc5a8147e",
@@ -1384,7 +1633,12 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Concrete, Fluid, Amorphous",
+				"slug": "concrete-fluid-amorphous"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-8188-9097-ca89bc7899b5",
@@ -1465,7 +1719,16 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Loopity Loop",
+				"slug": "loopity-loop"
+			},
+			{
+				"title": "Research, Reinterpretation, Reflection",
+				"slug": "research-reinterpretation-reflection"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-8162-ba25-ec3947e69985",
@@ -1631,7 +1894,20 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Loopity Loop",
+				"slug": "loopity-loop"
+			},
+			{
+				"title": "Research, Reinterpretation, Reflection",
+				"slug": "research-reinterpretation-reflection"
+			},
+			{
+				"title": "Set To Music",
+				"slug": "set-to-music"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-8179-ba08-d6d09c600c22",
@@ -1685,7 +1961,32 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "GD2 Final: portfolio website",
+				"slug": "gd2-final-portfolio-website"
+			},
+			{
+				"title": "Hacking the Behance API",
+				"slug": "hacking-the-behance-api"
+			},
+			{
+				"title": "HTML/CSS Poster",
+				"slug": "html-css-poster"
+			},
+			{
+				"title": "Lyrical Grid",
+				"slug": "lyrical-grid"
+			},
+			{
+				"title": "MQ Animations",
+				"slug": "mq-animations"
+			},
+			{
+				"title": "Paragraphs on Conceptual Art: web typesetting",
+				"slug": "paragraphs-on-conceptual-art-web-typesetting"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81a8-8527-c7d6c305c1f7",
@@ -1766,7 +2067,20 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Explanatory Explanatory",
+				"slug": "explanatory-explanatory"
+			},
+			{
+				"title": "Invisible Cities",
+				"slug": "invisible-cities"
+			},
+			{
+				"title": "Semiotic Still Life",
+				"slug": "semiotic-still-life"
+			}
+		]
 	},
 	{
 		"id": "43b55aa2-8d71-81fc-b1b0-fbf726eb4d89",
@@ -1820,7 +2134,12 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Animated Shapes",
+				"slug": "animated-shapes"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-810c-af30-c95cf220f1f9",
@@ -1874,7 +2193,20 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "A Digital Layout",
+				"slug": "a-digital-layout"
+			},
+			{
+				"title": "Background Hijinks",
+				"slug": "background-hijinks"
+			},
+			{
+				"title": "Percentage Grid: Flexible Form, Image, and Text",
+				"slug": "percentage-grid-flexible-form-image-and-text"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81e8-8fa7-ffb09ae80a48",
@@ -1928,7 +2260,20 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Degree Project Research Proposal",
+				"slug": "degree-project-research-proposal"
+			},
+			{
+				"title": "Explanatory Explanatory",
+				"slug": "explanatory-explanatory"
+			},
+			{
+				"title": "Zine-tastic",
+				"slug": "zine-tastic"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81e0-9220-f7c0a83a8732",
@@ -1955,7 +2300,16 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "55 Frame Remix",
+				"slug": "55-frame-remix"
+			},
+			{
+				"title": "Animated Shapes",
+				"slug": "animated-shapes"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-8180-b08d-c6716fd2e604",
@@ -1982,7 +2336,12 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Putting It All Together (multi-page site)",
+				"slug": "putting-it-all-together-multi-page-site"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-8162-a94d-ff9020885126",
@@ -2009,7 +2368,16 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Design-a-Mations",
+				"slug": "design-a-mations"
+			},
+			{
+				"title": "Love/Hate",
+				"slug": "love-hate"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-810e-8b56-c022b4e0c37b",
@@ -2036,7 +2404,20 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Sustainabilitize Your Designs",
+				"slug": "sustainabilitize-your-designs"
+			},
+			{
+				"title": "What Do You Want to Sustain? (engage an audience)",
+				"slug": "what-do-you-want-to-sustain-engage-an-audience"
+			},
+			{
+				"title": "What Does Sustainable Graphic Design Look Like? (Design-a-Day)",
+				"slug": "what-does-sustainable-graphic-design-look-like-design-a-day"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81fd-86bb-f2d4e9410edf",
@@ -2169,7 +2550,44 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "55 Frame Remix",
+				"slug": "55-frame-remix"
+			},
+			{
+				"title": "Animated Frames",
+				"slug": "animated-frames"
+			},
+			{
+				"title": "Animated Identity",
+				"slug": "animated-identity"
+			},
+			{
+				"title": "Animated Shapes",
+				"slug": "animated-shapes"
+			},
+			{
+				"title": "Animated Word",
+				"slug": "animated-word"
+			},
+			{
+				"title": "Design-a-Mations",
+				"slug": "design-a-mations"
+			},
+			{
+				"title": "GD3 Final Weeks Project (motion research)",
+				"slug": "gd3-final-weeks-project-motion-research"
+			},
+			{
+				"title": "Love/Hate",
+				"slug": "love-hate"
+			},
+			{
+				"title": "Time + Motion + Graphic Design: the essay",
+				"slug": "time-motion-graphic-design-the-essay"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-8147-9a10-ee908576aab8",
@@ -2196,7 +2614,32 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "HTML/CSS Poster",
+				"slug": "html-css-poster"
+			},
+			{
+				"title": "Love/Hate",
+				"slug": "love-hate"
+			},
+			{
+				"title": "Personal About Page",
+				"slug": "personal-about-page"
+			},
+			{
+				"title": "Putting It All Together (multi-page site)",
+				"slug": "putting-it-all-together-multi-page-site"
+			},
+			{
+				"title": "Semantic Elements",
+				"slug": "semantic-elements"
+			},
+			{
+				"title": "The Long Scroll",
+				"slug": "the-long-scroll"
+			}
+		]
 	},
 	{
 		"id": "43b55aa2-8d71-8168-a803-d065f50fad30",
@@ -2250,7 +2693,36 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "A Perfectly Wrapped Box",
+				"slug": "a-perfectly-wrapped-box"
+			},
+			{
+				"title": "Best/Worst (packaging)",
+				"slug": "best-worst-packaging"
+			},
+			{
+				"title": "Chinese Takeout Container",
+				"slug": "chinese-takeout-container"
+			},
+			{
+				"title": "Package Cooker",
+				"slug": "package-cooker"
+			},
+			{
+				"title": "Packaging the Immaterial",
+				"slug": "packaging-the-immaterial"
+			},
+			{
+				"title": "The Best Package Ever",
+				"slug": "the-best-package-ever"
+			},
+			{
+				"title": "Worst Re-Design",
+				"slug": "worst-re-design"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81a5-9bc4-f023f8d32802",
@@ -2277,7 +2749,20 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Sustainabilitize Your Designs",
+				"slug": "sustainabilitize-your-designs"
+			},
+			{
+				"title": "Sustainability Project Epilogue",
+				"slug": "sustainability-project-epilogue"
+			},
+			{
+				"title": "What Does Sustainable Graphic Design Look Like? (Design-a-Day)",
+				"slug": "what-does-sustainable-graphic-design-look-like-design-a-day"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81a6-bb44-d18397e767af",
@@ -2408,7 +2893,32 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Animated Frames",
+				"slug": "animated-frames"
+			},
+			{
+				"title": "Animated Identity",
+				"slug": "animated-identity"
+			},
+			{
+				"title": "Animated Shapes",
+				"slug": "animated-shapes"
+			},
+			{
+				"title": "Animated Word",
+				"slug": "animated-word"
+			},
+			{
+				"title": "Design-a-Mations",
+				"slug": "design-a-mations"
+			},
+			{
+				"title": "Time + Motion + Graphic Design: the essay",
+				"slug": "time-motion-graphic-design-the-essay"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81fc-b6fc-e197d9c35006",
@@ -2435,7 +2945,28 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "HTML/CSS Poster",
+				"slug": "html-css-poster"
+			},
+			{
+				"title": "Personal Chronology",
+				"slug": "personal-chronology"
+			},
+			{
+				"title": "Site Map",
+				"slug": "site-map"
+			},
+			{
+				"title": "Touch Interface",
+				"slug": "touch-interface"
+			},
+			{
+				"title": "Wiki Re-Design",
+				"slug": "wiki-re-design"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-81e3-8e11-f620827aa33b",
@@ -2620,7 +3151,12 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Reverse Storyboard",
+				"slug": "reverse-storyboard"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-8176-94f3-eb427ca40988",
@@ -2647,7 +3183,16 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Speculative Design (motion)",
+				"slug": "speculative-design-motion"
+			},
+			{
+				"title": "The Animated Text",
+				"slug": "the-animated-text"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-8145-a630-d6582010e37a",
@@ -2753,7 +3298,16 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Animated Identity",
+				"slug": "animated-identity"
+			},
+			{
+				"title": "Flipbook",
+				"slug": "flipbook"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-819c-8a52-f2d5071d3e48",
@@ -2780,7 +3334,36 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "2 Frames",
+				"slug": "2-frames"
+			},
+			{
+				"title": "Animate the Static",
+				"slug": "animate-the-static"
+			},
+			{
+				"title": "Animated Infographic",
+				"slug": "animated-infographic"
+			},
+			{
+				"title": "Animated Lyrics",
+				"slug": "animated-lyrics"
+			},
+			{
+				"title": "Graphic Elements on Found Footage",
+				"slug": "graphic-elements-on-found-footage"
+			},
+			{
+				"title": "Personal Reel",
+				"slug": "personal-reel"
+			},
+			{
+				"title": "Stop Motion Animation",
+				"slug": "stop-motion-animation"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-8110-bea6-cc671b0f1dac",
@@ -2832,7 +3415,12 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": []
+		"projects": [
+			{
+				"title": "Animated Identity",
+				"slug": "animated-identity"
+			}
+		]
 	},
 	{
 		"id": "41855aa2-8d71-819d-b185-f5d85b0cd0ac",

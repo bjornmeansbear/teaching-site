@@ -22,7 +22,7 @@
 		at: Named[];
 		with: Named[];
 		invitedBy: Named[];
-		projects: { title: string | null; link: string | null }[];
+		projects: { title: string; slug: string }[];
 	};
 
 	// Already sorted newest first by the sync script.
@@ -64,6 +64,7 @@
 				...years
 			)}{/if}.
 	</h1>
+	<p class="m-0"><a href="/projects">All the projects and assignments, A to Z</a></p>
 </header>
 
 <main>
@@ -114,12 +115,16 @@
 							{#if item.slides}
 								· <a href={item.slides} aria-label="Slides: {item.title}">Slides</a>
 							{/if}
-							{#each item.projects as project, n (n)}
-								· {#if project.link}<a href={project.link}>{project.title}</a>{:else}{project.title}{/if}
-							{/each}
 							{#if item.with.length}<span class="text-text-muted">· With {@render named(item.with)}</span>{/if}
 							{#if item.invitedBy.length}<span class="text-text-muted">· Invited by {@render named(item.invitedBy)}</span>{/if}
 							{#if item.oneLiner}<p class="m-0 text-text-muted">{item.oneLiner}</p>{/if}
+							{#if item.projects.length}
+								<ul class="mt-1 mb-1 list-none p-0 pl-3 text-sm" aria-label="Projects in {item.title}">
+									{#each item.projects as project (project.slug)}
+										<li><a href="/projects#{project.slug}">{project.title}</a></li>
+									{/each}
+								</ul>
+							{/if}
 						</td>
 						<td role="cell" class="text-text-muted max-desktop:empty:hidden"
 							>{item.appointment}</td

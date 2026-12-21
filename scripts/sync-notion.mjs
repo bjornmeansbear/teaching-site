@@ -1,13 +1,16 @@
-// Hand-run sync: Notion -> src/lib/data/teaching.json.
+// Hand-run sync: Notion -> src/lib/data/teaching.json and projects.json.
 // Run with `npm run sync` (reads NOTION_TOKEN from .env). The site build never
-// talks to Notion; it only reads the JSON this writes, which gets committed.
+// talks to Notion; it only reads the JSON these write, which gets committed.
 //
 // Privacy rules, enforced here and nowhere else:
 //   - Only Teaching rows with Visibility = Public are written.
 //   - Notes fields are never read into the output.
 //   - A person or organization (At / With / Invited by) is named only if its
 //     People & Organizations row has "OK to name" checked; otherwise dropped.
-//   - A linked course project is included only if its own Visibility is Public.
+//   - A course project is included only if it is mine ("Written by" is blank),
+//     is not an "Idea", and is not tagged "Check before reuse".
+//   - A project names a class only if that class is itself Public.
+//   - Briefs behind a login (Canvas, a private repo) are left out, not linked.
 
 import { writeFile } from 'node:fs/promises';
 
@@ -18,7 +21,15 @@ if (!TOKEN) {
 }
 
 const TEACHING_DS = '41855aa2-8d71-81b9-8e62-000b26ef320e';
+const PROJECTS_DS = '55255565-5ec9-40da-b464-06f32559b0cb';
 const OUT = new URL('../src/lib/data/teaching.json', import.meta.url);
+const PROJECTS_OUT = new URL('../src/lib/data/projects.json', import.meta.url);
+
+// Addresses a visitor can't open. Take a line out if that changes.
+const NOT_PUBLIC = [
+	'https://mica.instructure.com/',
+	'https://github.com/bjornmeansbear/syllabibuilder/'
+];
 const API = 'https://api.notion.com/v1';
 const HEADERS = {
 	Authorization: `Bearer ${TOKEN}`,
@@ -86,20 +97,16 @@ async function namedPeople(ids) {
 	return out;
 }
 
-async function publicProjects(ids) {
-	const out = [];
-	for (const id of ids) {
-		const p = await getPage(id);
-		if (select(p.properties.Visibility) === 'Public') {
-			out.push({
-				title: titleOf(p),
-				oneLiner: text(p.properties['One-liner']),
-				link: url(p.properties['Source URL'])
-			});
-		}
-	}
-	return out;
-}
+const slugify = (s) =>
+	s
+		.normalize('NFKD')
+		.replace(/[^\x00-\x7f]/g, '')
+		.toLowerCase()
+		.replace(/[^a-z0-9]+/g, '-')
+		.replace(/^-|-$/g, '');
+
+const openLink = (link) =>
+	link && !NOT_PUBLIC.some((start) => link.toLowerCase().startsWith(start)) ? link : null;
 
 const rows = await queryAll(TEACHING_DS, {
 	property: 'Visibility',
@@ -127,7 +134,7 @@ for (const row of rows) {
 		at: await namedPeople(relIds(p.At)),
 		with: await namedPeople(relIds(p.With)),
 		invitedBy: await namedPeople(relIds(p['Invited by'])),
-		projects: await publicProjects(relIds(p['Course projects']))
+		projects: []
 	});
 }
 
@@ -139,5 +146,45 @@ items.sort(
 		(a.title ?? '').localeCompare(b.title ?? '')
 );
 
+// Course projects, A to Z, each with its public classes (newest first).
+const classOrder = new Map(items.map((item, i) => [item.id, i]));
+const projects = (await queryAll(PROJECTS_DS))
+	.filter(
+		({ properties: p }) =>
+			titleOf({ properties: p }) &&
+			!text(p['Written by']) &&
+			!p.Idea?.checkbox &&
+			!multi(p.Tags).includes('Check before reuse')
+	)
+	.map((row) => {
+		const p = row.properties;
+		const title = titleOf(row);
+		return {
+			id: row.id,
+			slug: slugify(title),
+			title,
+			aka: text(p.AKA),
+			brief: openLink(url(p.Source)),
+			arena: url(p['Are.na']),
+			classes: relIds(p['Taught in'])
+				.filter((id) => classOrder.has(id))
+				.sort((a, b) => classOrder.get(a) - classOrder.get(b))
+		};
+	})
+	.sort((a, b) => (a.slug < b.slug ? -1 : 1));
+
+// The slug is the project's address on /projects, so two can't share one.
+const slugs = new Set();
+for (const project of projects) {
+	if (slugs.has(project.slug)) {
+		throw new Error(`Two course projects are both called "${project.title}". Rename one in Notion.`);
+	}
+	slugs.add(project.slug);
+	for (const id of project.classes) {
+		items[classOrder.get(id)].projects.push({ title: project.title, slug: project.slug });
+	}
+}
+
+await writeFile(PROJECTS_OUT, JSON.stringify(projects, null, '\t') + '\n');
 await writeFile(OUT, JSON.stringify(items, null, '\t') + '\n');
-console.log(`Wrote ${items.length} public rows to src/lib/data/teaching.json`);
+console.log(`Wrote ${items.length} public rows and ${projects.length} projects to src/lib/data/`);

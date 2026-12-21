@@ -7,15 +7,17 @@ over the years. Lives at teaching.kristianbjornard.com.
 
 The record lives in Notion (the **Teaching** database in Portfolio Index,
 linked to Course Projects and People & Organizations). A sync script that I run
-by hand reads Notion and writes `src/lib/data/teaching.json`, which gets
-committed. The site is fully static (SvelteKit + `adapter-static`) and the
+by hand reads Notion and writes `teaching.json` and `projects.json` in `src/lib/data/`,
+which get committed. The site is fully static (SvelteKit + `adapter-static`) and the
 build never talks to Notion.
 
 What gets published is decided in Notion, and enforced by the sync script:
 
 - only Teaching rows with **Visibility = Public**
 - people and organizations only if **OK to name** is checked
-- linked course projects only if their own Visibility is Public
+- course projects only if they're mine (**Written by** is blank), aren't marked
+  **Idea**, and aren't tagged **Check before reuse**
+- a brief is linked only if a visitor can open it (no Canvas, no private repo)
 - Notes fields are never synced
 
 ## Updating
@@ -23,7 +25,7 @@ What gets published is decided in Notion, and enforced by the sync script:
 ```sh
 cp .env.example .env    # once: add the Notion integration token
 npm install             # once
-npm run sync            # Notion -> src/lib/data/teaching.json
+npm run sync            # Notion -> src/lib/data/
 npm run dev             # look at it
 git add src/lib/data && git commit -m "sync teaching data"
 ```
