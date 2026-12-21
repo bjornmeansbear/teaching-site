@@ -1,7 +1,6 @@
 # The Explainer Video
 
 GD420 Advanced Design 2 — Fall 2026
-Seven points.
 
 A 3–5 minute video that explains your project. Everyone makes one.
 
@@ -39,22 +38,3 @@ Three to five minutes goes fast. Some of these get a sentence. Spend your time o
 ## Submitting
 
 The link to your video (unlisted is fine) and the MP4 in your Degree Project folder.
-
-## How it's graded
-
-Complete or incomplete. Turn it in and you get all seven points. I'm keeping these for my archive; they aren't shown in the exhibition.
-
-<!-- NOTES
-     - Changed late in the term: the live presentation became a required explainer video, with live
-       presenting optional (volunteer, ungraded). KB is checking with students that they like it.
-     - Still carries the verbal half of CLO 3: every student presents, in recorded form.
-     - Precedent: Spring 2020 distance AD2 (KB + Isaac Gertman) allowed a screen-recorded
-       5–10 min slide presentation in place of a process book, with final documentation
-       uploaded to the class shared drive. That's the model for both this video and the
-       Degree Project archive. (The Spring 2024 exhibition loop videos are not the model.)
-     - Refinement group splits 28/14/7: degree project, case study, explainer video.
-     - Captions: expected but ungraded in Fall 2026 (introduced late in the term). NEXT YEAR:
-       make captions part of the Clarity score, and announce it at the start of the term.
-     - Later dropped the screening and live option. Videos are turned in for KB's archive, not shown
-       in the exhibit, and graded complete/incomplete (7 pts).
--->

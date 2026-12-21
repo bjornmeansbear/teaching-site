@@ -1,7 +1,6 @@
 # Documentation
 
 GD420 Advanced Design 2 — Fall 2026
-Eight points.
 
 Photographs of your work, installed and on its own.
 
@@ -28,39 +27,3 @@ That's how group shows actually get documented. If that's your exhibition role, 
 ## Submitting
 
 Upload here, or submit a link to your folder in the class drive. Full resolution. Named sensibly — `lastname_projectname_01.jpg`, not `IMG_4471.jpg`. You are naming these for the person you'll be in eighteen months, going through a folder looking for one specific image.
-
-## How it's graded
-
-Four criteria, each worth 2 points. Who pressed the shutter doesn't matter — you're graded on the images you submit.
-
-**Coverage**
-**2** — installed view, detail, and the work itself.
-**1** — one or two of the three. Usually a wide shot and nothing else.
-**0** — not submitted.
-
-**Technically sound**
-**2** — in focus, properly exposed, clean frame.
-**1** — usable but flawed. Soft, dark, or something distracting in shot.
-**0** — unusable.
-
-**Portfolio-ready**
-**2** — you'd put these on your site without apology.
-**1** — they record what happened but you'd reshoot before showing anyone.
-**0** — no.
-
-**Submitted usably**
-**2** — full resolution, sensibly named.
-**1** — one of the two.
-**0** — screenshots, or a folder of camera defaults.
-
-<!-- NOTES
-     - Shoot right after install, not on the last day. The images exist before anyone drifts,
-       and the last night is already carrying presentations and the opening.
-     - Documentation coordinator joins the 2019 role list: curator, display designer,
-       installation coordinator, production, deinstallation coordinator.
-     - Using the crew's photos is fine and expected. The student is still choosing which
-       images and making sure their work got covered — that's what's graded.
-     - Distinct from the Degree Project submission, which is digital files of the work itself.
-       This is photographs of what it became in a room. Collapse them if that's too fine.
-     - Exhibit group raw points: exhibition text 6, documentation 8.
--->

@@ -33,12 +33,3 @@ Quality is not the criterion in these weeks. Count is. Make the pile.
 **Across all phases: failures count.** A week spent on something that didn't work, documented and explained, is a 2. If you only ever show me things that look resolved, you are hiding the part I am actually grading. Show me the wreckage.
 
 Fifteen sessions, and I drop your two lowest scores — the same two you're already told to plan for under Attendance. A single week is worth about 1.5% of your final grade. No single week can hurt you much. That is the point: it should be cheap to show me something bad.
-
-### How the project itself is judged
-
-Four criteria, applied to the process archive and the final work together:
-
-- **Range explored** — how many genuinely different directions you tested. Five variations of one idea is one direction.
-- **Response to critique** — did feedback change the work? I should be able to see the before and the after.
-- **Distance traveled** — is where you ended up different from where you started, and can you say why you left the first position behind? If you arrived in September with a strong idea and went deep instead of wide, depth counts in place of distance.
-- **Execution** — craft appropriate to the form you chose.
