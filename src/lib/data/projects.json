@@ -196,17 +196,6 @@
 		]
 	},
 	{
-		"id": "43b55aa2-8d71-8150-93d4-dad657961c13",
-		"slug": "career-plans-a-and-b",
-		"title": "Career Plans A and B",
-		"aka": null,
-		"brief": null,
-		"arena": null,
-		"classes": [
-			"41855aa2-8d71-81f5-953c-eeab8a8f12dd"
-		]
-	},
-	{
 		"id": "41855aa2-8d71-8160-a121-e232667578e8",
 		"slug": "chinese-takeout-container",
 		"title": "Chinese Takeout Container",
@@ -298,17 +287,6 @@
 		]
 	},
 	{
-		"id": "43b55aa2-8d71-811b-9db4-dc10f6737e56",
-		"slug": "degree-project-research-proposal",
-		"title": "Degree Project Research Proposal",
-		"aka": null,
-		"brief": null,
-		"arena": null,
-		"classes": [
-			"41855aa2-8d71-8162-acd7-ff5be06e9361"
-		]
-	},
-	{
 		"id": "41855aa2-8d71-81cd-98cb-da3635b89bfd",
 		"slug": "design-a-mations",
 		"title": "Design-a-Mations",
@@ -392,7 +370,7 @@
 		"id": "43b55aa2-8d71-81a5-a75a-f176e6562406",
 		"slug": "explanatory-explanatory",
 		"title": "Explanatory Explanatory",
-		"aka": "How To \\_ …",
+		"aka": "How To _ …",
 		"brief": null,
 		"arena": null,
 		"classes": [
@@ -810,17 +788,6 @@
 		]
 	},
 	{
-		"id": "43b55aa2-8d71-8130-a0e9-d58315638330",
-		"slug": "personal-brand-and-portfolio",
-		"title": "Personal Brand and Portfolio",
-		"aka": null,
-		"brief": null,
-		"arena": null,
-		"classes": [
-			"41855aa2-8d71-81f5-953c-eeab8a8f12dd"
-		]
-	},
-	{
 		"id": "41855aa2-8d71-81a8-a979-deeefe680ccd",
 		"slug": "personal-chronology",
 		"title": "Personal Chronology",
@@ -976,17 +943,6 @@
 		]
 	},
 	{
-		"id": "43b55aa2-8d71-8159-a26c-d989d1aaeee4",
-		"slug": "speaker-reflection",
-		"title": "Speaker Reflection",
-		"aka": null,
-		"brief": null,
-		"arena": null,
-		"classes": [
-			"41855aa2-8d71-81f5-953c-eeab8a8f12dd"
-		]
-	},
-	{
 		"id": "41855aa2-8d71-8197-8500-efc8e66b870d",
 		"slug": "speculative-design-motion",
 		"title": "Speculative Design (motion)",
@@ -1013,9 +969,10 @@
 		"slug": "stop-motion-animation",
 		"title": "Stop Motion Animation",
 		"aka": null,
-		"brief": null,
+		"brief": "https://gd3.ookb.co/projects.html",
 		"arena": null,
 		"classes": [
+			"41855aa2-8d71-811d-a139-f459d26539c2",
 			"41855aa2-8d71-819c-8a52-f2d5071d3e48"
 		]
 	},

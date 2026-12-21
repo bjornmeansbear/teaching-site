@@ -1,5 +1,32 @@
 [
 	{
+		"id": "43d55aa2-8d71-80f3-8161-c8c9d3ce6b56",
+		"title": "Professional Practice and Portfolio",
+		"code": "GD 301",
+		"type": "Course",
+		"role": "Instructor",
+		"appointment": "Full-time faculty",
+		"level": [
+			"Undergraduate"
+		],
+		"season": "Spring",
+		"year": 2027,
+		"date": null,
+		"sections": null,
+		"oneLiner": "Formerly Flexible Design Studio: Professional Practice.",
+		"link": null,
+		"slides": null,
+		"at": [
+			{
+				"name": "Maryland Institute College of Art (MICA)",
+				"website": "https://www.mica.edu"
+			}
+		],
+		"with": [],
+		"invitedBy": [],
+		"projects": []
+	},
+	{
 		"id": "41855aa2-8d71-81e0-8c10-f4b744dc0323",
 		"title": "Visual Communication",
 		"code": "DI 220",
@@ -148,7 +175,7 @@
 		"code": null,
 		"type": "Guest lecture",
 		"role": "Guest",
-		"appointment": null,
+		"appointment": "Visiting artist",
 		"level": [
 			"Undergraduate"
 		],
@@ -635,20 +662,7 @@
 		],
 		"with": [],
 		"invitedBy": [],
-		"projects": [
-			{
-				"title": "Career Plans A and B",
-				"slug": "career-plans-a-and-b"
-			},
-			{
-				"title": "Personal Brand and Portfolio",
-				"slug": "personal-brand-and-portfolio"
-			},
-			{
-				"title": "Speaker Reflection",
-				"slug": "speaker-reflection"
-			}
-		]
+		"projects": []
 	},
 	{
 		"id": "43b55aa2-8d71-8125-bd5e-f44b0aabd228",
@@ -2262,10 +2276,6 @@
 		"invitedBy": [],
 		"projects": [
 			{
-				"title": "Degree Project Research Proposal",
-				"slug": "degree-project-research-proposal"
-			},
-			{
 				"title": "Explanatory Explanatory",
 				"slug": "explanatory-explanatory"
 			},
@@ -3155,6 +3165,10 @@
 			{
 				"title": "Reverse Storyboard",
 				"slug": "reverse-storyboard"
+			},
+			{
+				"title": "Stop Motion Animation",
+				"slug": "stop-motion-animation"
 			}
 		]
 	},
