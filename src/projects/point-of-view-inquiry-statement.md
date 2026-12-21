@@ -70,6 +70,3 @@ Six things, each worth 0, 1, or 2.
 
 Work that goes past the brief can earn a point above the twelve.
 
----
-
-## Rubric/Grading Criteria

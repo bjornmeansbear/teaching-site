@@ -34,6 +34,15 @@ git add src/lib/data && git commit -m "sync teaching data"
 The Notion integration needs access to Teaching, People & Organizations and
 Course Projects. `.env` is git-ignored; never commit the token.
 
+## Project briefs
+
+A project can have its own page at `/projects/<slug>`: put the brief in
+`src/projects/<slug>.md`, using the slug from `src/lib/data/projects.json`. The
+page takes its title and classes from Notion and its words from the file.
+
+`<!-- notes -->` stay off the page, but this repo is public, so anyone can read
+them in the file. Leave out student names, rooms, and links that need a login.
+
 ## Talk pages
 
 A talk can have its own page at `/talks/<slug>`: the words as an essay, with

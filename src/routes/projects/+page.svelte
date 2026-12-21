@@ -1,29 +1,14 @@
 <script lang="ts">
-	import teaching from '$lib/data/teaching.json';
 	import projects from '$lib/data/projects.json';
+	import { EMAIL, REPO, taughtIn } from '$lib/projects';
 
-	const REPO = 'https://github.com/bjornmeansbear/teaching-site';
-	const EMAIL = 'wjerkshop@pm.me';
-
-	const classes = new Map(teaching.map((c) => [c.id, c]));
-
-	// "Graphic Design 3 (Fall 2014, Fall 2013)": one entry per course, its
-	// terms together, newest first.
-	const taughtIn = (ids: string[]) => {
-		const terms = new Map<string, string[]>();
-		for (const id of ids) {
-			const c = classes.get(id);
-			if (!c?.title) continue;
-			const term = [c.season, c.year].filter(Boolean).join(' ');
-			terms.set(c.title, [...(terms.get(c.title) ?? []), term]);
-		}
-		return [...terms].map(([title, when]) => `${title} (${when.join(', ')})`).join('; ');
-	};
+	let { data } = $props();
+	const briefs = $derived(new Set(data.briefs));
 
 	const suggest = (p: { title: string; slug: string }) =>
 		`${REPO}/issues/new?${new URLSearchParams({
 			title: `Project: ${p.title}`,
-			body: `About https://teaching.kristianbjornard.com/projects#${p.slug}\n\nWhat I'd change, or what happened when I taught it:\n\n`
+			body: `About https://teaching.kristianbjornard.com/projects/#${p.slug}\n\nWhat I'd change, or what happened when I taught it:\n\n`
 		})}`;
 </script>
 
@@ -56,14 +41,17 @@
 	<ul class="m-0 list-none p-0">
 		{#each projects as project (project.id)}
 			<li id={project.slug} class="scroll-mt-4 border-b border-border py-2 target:border-l-4 target:pl-3">
-				<h2 class="m-0 text-base">{project.title}</h2>
+				<h2 class="m-0 text-base">
+					{#if briefs.has(project.slug)}<a href="/projects/{project.slug}/">{project.title}</a
+						>{:else}{project.title}{/if}
+				</h2>
 				{#if project.aka}<p class="m-0 text-sm text-text-muted">{project.aka}</p>{/if}
 				{#if project.with}<p class="m-0 text-sm">Written with {project.with}</p>{/if}
 				{#if project.classes.length}
 					<p class="m-0 text-sm text-text-muted">{taughtIn(project.classes)}</p>
 				{/if}
 				<p class="m-0 flex flex-wrap gap-x-3 text-sm">
-					{#if project.brief}<a href={project.brief} aria-label="Brief: {project.title}">Brief</a>{/if}
+					{#if project.brief && !briefs.has(project.slug)}<a href={project.brief} aria-label="Brief: {project.title}">Brief</a>{/if}
 					{#if project.arena}<a href={project.arena} aria-label="References on Are.na: {project.title}"
 							>References on Are.na</a
 						>{/if}

@@ -29,6 +29,7 @@
 	const items = teaching as Item[];
 
 	const pages = $derived(new Map(data.pages));
+	const briefs = $derived(new Set(data.briefs));
 
 	const years = items.map((i) => i.year).filter((y): y is number => y !== null);
 
@@ -64,7 +65,7 @@
 				...years
 			)}{/if}.
 	</h1>
-	<p class="m-0"><a href="/projects">All the projects and assignments, A to Z</a></p>
+	<p class="m-0"><a href="/projects/">All the projects and assignments, A to Z</a></p>
 </header>
 
 <main>
@@ -121,7 +122,7 @@
 							{#if item.projects.length}
 								<ul class="mt-1 mb-1 list-none p-0 pl-3 text-sm" aria-label="Projects in {item.title}">
 									{#each item.projects as project (project.slug)}
-										<li><a href="/projects#{project.slug}">{project.title}</a></li>
+										<li><a href={briefs.has(project.slug) ? `/projects/${project.slug}/` : `/projects/#${project.slug}`}>{project.title}</a></li>
 									{/each}
 								</ul>
 							{/if}
