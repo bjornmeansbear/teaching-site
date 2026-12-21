@@ -43,6 +43,9 @@ page takes its title and classes from Notion and its words from the file.
 `<!-- notes -->` stay off the page, but this repo is public, so anyone can read
 them in the file. Leave out student names, rooms, and links that need a login.
 
+A "How it's graded" section stays off the page too, and so does a line like
+"Fourteen points." The site shares the project, not the grading.
+
 ## Talk pages
 
 A talk can have its own page at `/talks/<slug>`: the words as an essay, with
