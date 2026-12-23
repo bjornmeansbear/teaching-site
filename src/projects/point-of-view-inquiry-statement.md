@@ -24,7 +24,7 @@ Point of View/Inquiry Statement examples: https://mica-gd.notion.site/Point-of-v
 
 **A short paragraph on where the tension came from.** Point at what showed it to you — something you found in the first three weeks, in your archive, in your territory map. This is the part that separates a statement you researched from an opinion you arrived with in August.
 
-**Any alternates you're still weighing.** If you have two or three domains live, bring them all. The grade is on the primary one. We'll talk through the others.
+**Any alternates you're still weighing.** If you have two or three domains live, bring them all. We'll talk through the others.
 
 ## This will change
 
